@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Hyperdrive](https://cloudflare.com)**  
-
-  Globally distributed database connector and connection pooler that turns regional PostgreSQL and MySQL databases into fast, globally accessible databases from Cloudflare Workers with edge query caching.
-
-
-
-- **[Amazon RDS Proxy](https://amazon.com)**  
-
-  Fully managed, highly available database proxy for Amazon RDS and Aurora that pools and shares database connections, reduces failover times by up to 66%, and enforces IAM authentication.
-
-
-
-- **[Supabase Supavisor (Managed Cloud Pooler)](https://supabase.com)**  
-
-  Cloud-native, multi-tenant PostgreSQL connection pooler built into Supabase handling millions of concurrent serverless and edge connections via IPv4/IPv6 transaction mode.
-
-
-
-- **[Neon Connection Pooler](https://neon.tech)**  
-
-  Managed PgBouncer-powered connection pooling built into Neon serverless Postgres supporting up to 10,000+ concurrent pooled connections alongside instant compute autoscaling.
-
-
-
-- **[PlanetScale (VTGate Serverless Driver & Pooler)](https://planetscale.com)**  
-
-  Cloud-native MySQL platform powered by Vitess providing built-in connection pooling, HTTP/Fetch serverless drivers for edge runtimes, and zero-downtime shard routing.
-
-
-
-- **[Prisma Accelerate](https://prisma.io)**  
-
-  Global database connection pooler and managed edge query cache enabling serverless and edge applications to maintain warm database pools across global regions.
-
-
-
-- **[ScaleGrid (Managed Connection Pooling)](https://scalegrid.io)**  
-
-  Multi-cloud Database-as-a-Service (DBaaS) platform featuring integrated PgBouncer and ProxySQL connection pooling, automated failovers, and high-availability clusters.
-
-
-
-- **[Heimdall Data](https://heimdalldata.com)**  
-
-  Database proxy platform offering intelligent connection pooling, automated read/write splitting, SQL query caching into Redis/Hazelcast, and Active Directory authentication.
-
-
-
-- **[Crunchy Bridge (Managed PgBouncer)](https://crunchydata.com)**  
-
-  Managed cloud PostgreSQL service offering built-in transaction and session connection pooling, automated failover, and multi-region read replicas.
-
-
-
-- **[Aiven for PostgreSQL & MySQL (Built-in Pooler)](https://aiven.io)**  
-
-  Managed open-source data cloud providing configurable per-service PgBouncer connection pools, private networking, and automated zero-downtime upgrades.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Hyperdrive](https://cloudflare.com)** | Globally distributed database connector and connection pooler that turns regional PostgreSQL and MySQL databases into fast, globally accessible databases from Cloudflare Workers with edge query caching. | Workers Paid plan starts at **$5/month** (includes unlimited Hyperdrive queries, 10M Workers requests, and 30M CPU ms/month). | **Free forever (Workers Free):** 100,000 database queries/day (resets 00:00 UTC) and up to 20 origin connections per Hyperdrive config. |
+| **[Amazon RDS Proxy](https://amazon.com)** | Fully managed, highly available database proxy for Amazon RDS and Aurora that pools and shares database connections, reduces failover times by up to 66%, and enforces IAM authentication. | Starts at **$0.015 per vCPU-hour** (or ~$0.015/ACU-hour for Aurora Serverless v2; minimum 2 vCPUs for standard RDS instances). | **No free tier or free trial** (excluded from AWS Free Tier; billed continuously per vCPU-hour while provisioned). |
+| **[Supabase Supavisor (Managed Cloud Pooler)](https://supabase.com)** | Cloud-native, multi-tenant PostgreSQL connection pooler built into Supabase handling millions of concurrent serverless and edge connections via IPv4/IPv6 transaction mode. | Pro plan starts at **$25/month** (includes $10 compute credit for Micro compute with 200 pooler connections, 8 GB DB, 250 GB egress). | **Free forever:** 2 active projects, 500 MB DB, 1 GB file storage, 5 GB uncached + 5 GB cached egress/month; projects pause after 7 days of inactivity. |
+| **[Neon Connection Pooler](https://neon.tech)** | Managed PgBouncer-powered connection pooling built into Neon serverless Postgres supporting up to 10,000+ concurrent pooled connections alongside instant compute autoscaling. | Launch plan starts at **$0.106 per CU-hour** + **$0.35/GB-month** storage (usage-based, up to 20 GB storage and 16 CU autoscaling). | **Free forever:** 100 projects, 1 GB storage/project, 100 CU-hours/project, 5 GB egress/project, 10 branches, scales to zero after 5 min inactivity. |
+| **[PlanetScale (VTGate Serverless Driver & Pooler)](https://planetscale.com)** | Cloud-native MySQL platform powered by Vitess providing built-in connection pooling, HTTP/Fetch serverless drivers for edge runtimes, and zero-downtime shard routing. | Single-node Postgres starts at **$5/month** (PS-5); HA Postgres starts at **$15/month**; Vitess (MySQL) clusters start at **$39/month**. | **No free tier or free trial** (Hobby tier deprecated April 2024; charges begin immediately upon database creation). |
+| **[Prisma Accelerate](https://prisma.io)** | Global database connection pooler and managed edge query cache enabling serverless and edge applications to maintain warm database pools across global regions. | Starter plan starts at **$10/month**; Pro plan starts at **$49/month** (plus usage overages). | **Free forever:** 60,000 database operations/month and 1 KiB egress/query with hard spend limits enabled by default. |
+| **[ScaleGrid (Managed Connection Pooling)](https://scalegrid.io)** | Multi-cloud Database-as-a-Service (DBaaS) platform featuring integrated PgBouncer and ProxySQL connection pooling, automated failovers, and high-availability clusters. | Dedicated hosting starts at **$10/month** (Redis), **$13/month** (PostgreSQL), **$18/month** (MongoDB), and **$23/month** (MySQL). | **7-day free trial** (no credit card required): limited to 1 Micro standalone instance per DB type (Clone, Peek at Backup, and Scaling disabled; BYOC trials have no feature limits). |
+| **[Heimdall Data](https://heimdalldata.com)** | Database proxy platform offering intelligent connection pooling, automated read/write splitting, SQL query caching into Redis/Hazelcast, and Active Directory authentication. | Commercial/Enterprise packages start around **$210–$420/month** (or hourly via AWS/Azure/GCP/Oracle Marketplaces). | **Free Developer Edition** for non-production/PoC use, plus **14–30 day cloud marketplace free trials** (varies by cloud provider). |
+| **[Crunchy Bridge (Managed PgBouncer)](https://crunchydata.com)** | Managed cloud PostgreSQL service offering built-in transaction and session connection pooling, automated failover, and multi-region read replicas. | `Hobby-0` tier starts at **$9–$10/month** (prorated to the second based on usage). | **No permanent free tier or free trial** (billed per second/hour from provisioning on `Hobby-0` and above). |
+| **[Aiven for PostgreSQL & MySQL (Built-in Pooler)](https://aiven.io)** | Managed open-source data cloud providing configurable per-service PgBouncer connection pools, private networking, and automated zero-downtime upgrades. | Developer tier starts at **$5/month** (1 CPU, 1 GB RAM, 8 GB storage, always-on). | **Free forever:** 1 single-node VM (1 CPU, 1 GB RAM, 1 GB storage), max 20 connections, no static IPs/VPC, powers off after extended inactivity. |
 
 
 
