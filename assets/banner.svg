@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Ambient Glowing Orbs (Background) -->
+  <circle cx="220" cy="160" r="190" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;250;220" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Connection Pooling Flow (Right Side Background) -->
+  <g opacity="0.75">
+    <!-- Edge Workers -> Pooler Lines -->
+    <path d="M 780 90 C 840 90, 860 160, 920 160" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 780 160 L 920 160" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 780 230 C 840 230, 860 160, 920 160" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Pooler -> Origin DBs Lines -->
+    <path d="M 980 160 C 1030 160, 1040 115, 1090 115" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="8 4" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 980 160 C 1030 160, 1040 205, 1090 205" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="8 4" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Edge Nodes -->
+    <rect x="730" y="74" width="50" height="32" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="755" y="94" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">EDGE</text>
+
+    <rect x="730" y="144" width="50" height="32" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="755" y="164" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">EDGE</text>
+
+    <rect x="730" y="214" width="50" height="32" rx="6" fill="#0f172a" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="755" y="234" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">EDGE</text>
+
+    <!-- Central Pooler Node -->
+    <rect x="910" y="132" width="76" height="56" rx="10" fill="#1e1b4b" stroke="url(#accentGrad)" stroke-width="2" filter="url(#glow)"/>
+    <text x="948" y="157" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" text-anchor="middle">POOLER</text>
+    <text x="948" y="173" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9" text-anchor="middle">MUX</text>
+
+    <!-- Origin DB Nodes -->
+    <rect x="1090" y="95" width="56" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="1118" y="119" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="600" text-anchor="middle">DB 1</text>
+
+    <rect x="1090" y="185" width="56" height="40" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="1118" y="209" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="600" text-anchor="middle">DB 2</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, crisp, high contrast) -->
+  <g>
+    <rect x="56" y="72" width="640" height="176" rx="12" fill="#090d16" fill-opacity="0.72"/>
+    <text x="72" y="128" fill="url(#accentGrad)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">
+      Awesome Edge Database
+    </text>
+    <text x="72" y="172" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">
+      Connection Pooling
+    </text>
+    <text x="72" y="212" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="500">
+      Serverless Multiplexing • Transaction Pooling • Edge Query Caching
+    </text>
+  </g>
+</svg>
