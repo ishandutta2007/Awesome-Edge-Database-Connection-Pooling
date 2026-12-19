@@ -53,76 +53,76 @@ The edge and serverless database connection pooling sector sits within the broad
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Envoy Proxy (Postgres & MySQL Network Filters)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy (Postgres & MySQL Network Filters)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   CNCF graduated cloud-native edge and service proxy featuring L4 TCP connection pooling, TLS termination, and wire-protocol inspection filters for PostgreSQL, MySQL, MongoDB, and Redis.
 
-- **[Neon Proxy (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon Proxy (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   Open-source serverless Postgres proxy written in Rust supporting SQL-over-HTTP for edge runtimes, SNI-based tenant routing, and integrated PgBouncer pooling.
 
-- **[Vitess (`vitessio/vitess` - VTGate)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess` - VTGate)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated open-source database clustering system featuring `VTGate`, a stateless proxy that pools MySQL connections, routes sharded queries, and shields backends from connection storms.
 
-- **[ShardingSphere-Proxy (Apache ShardingSphere)](https://github.com/apache/shardingsphere)** [![GitHub stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
+- **[ShardingSphere-Proxy (Apache ShardingSphere)](https://github.com/apache/shardingsphere)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
   Open-source distributed database proxy supporting PostgreSQL and MySQL wire protocols with connection pooling, data sharding, read/write splitting, and encryption.
 
-- **[MySQL Router (`mysql/mysql-server`)](https://github.com/mysql/mysql-server)** [![GitHub stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
+- **[MySQL Router (`mysql/mysql-server`)](https://github.com/mysql/mysql-server)** [![GitHub_Stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
   Lightweight open-source middleware part of MySQL InnoDB Cluster providing transparent client connection routing, pooling, and failover across primary and replica nodes.
 
-- **[Twemproxy (`twitter/twemproxy` / nutcracker)](https://github.com/twitter/twemproxy)** [![GitHub stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
+- **[Twemproxy (`twitter/twemproxy` / nutcracker)](https://github.com/twitter/twemproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
   Fast, lightweight open-source proxy for Memcached and Redis protocols developed at Twitter to dramatically reduce open connection counts on backend cache servers.
 
-- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF open-source Kubernetes operator for PostgreSQL featuring declarative, zero-downtime `Pooler` custom resources built on PgBouncer with automated TLS certificate rotation.
 
-- **[Patroni](https://github.com/zalando/patroni)** [![GitHub stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
+- **[Patroni](https://github.com/zalando/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
   High-availability PostgreSQL cluster manager frequently paired with HAProxy and PgBouncer to ensure pooled connections automatically follow the active primary node.
 
-- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   Industry-standard open-source TCP/HTTP load balancer and reverse proxy widely deployed in front of PgBouncer and ProxySQL clusters for health-checked database VIP routing.
 
-- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance, protocol-aware open-source proxy for MySQL, MariaDB, and Percona Server offering connection multiplexing, dynamic read/write splitting, query rewriting, and zero-downtime hostgroup failover.
 
-- **[PgDog](https://github.com/pgdogdev/pgdog)** [![GitHub stars](https://img.shields.io/github/stars/pgdogdev/pgdog?style=social&color=white)](https://github.com/pgdogdev/pgdog/stargazers)  
+- **[PgDog](https://github.com/pgdogdev/pgdog)** [![GitHub_Stars](https://img.shields.io/github/stars/pgdogdev/pgdog?style=social&color=white)](https://github.com/pgdogdev/pgdog/stargazers)  
   High-performance PostgreSQL transaction pooler, load balancer, and sharding proxy written in Rust, designed for high-concurrency serverless and microservice workloads.
 
-- **[Readyset](https://github.com/readysettech/readyset)** [![GitHub stars](https://img.shields.io/github/stars/readysettech/readyset?style=social&color=white)](https://github.com/readysettech/readyset/stargazers)  
+- **[Readyset](https://github.com/readysettech/readyset)** [![GitHub_Stars](https://img.shields.io/github/stars/readysettech/readyset?style=social&color=white)](https://github.com/readysettech/readyset/stargazers)  
   Lightweight open-source SQL caching and connection proxy written in Rust that sits in front of PostgreSQL or MySQL, incrementally maintaining materialized query results at the edge.
 
-- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Flagship, ultra-lightweight open-source connection pooler for PostgreSQL written in C supporting session, transaction, and statement pooling modes with minimal memory overhead (~2KB per connection).
 
-- **[Crunchy Postgres Operator (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy Postgres Operator (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   Open-source Kubernetes operator that automatically provisions, scales, and manages high-availability PgBouncer connection pooling sidecars and deployments alongside PostgreSQL clusters.
 
-- **[PgCat](https://github.com/postgresml/pgcat)** [![GitHub stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
+- **[PgCat](https://github.com/postgresml/pgcat)** [![GitHub_Stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
   High-performance, multi-threaded PostgreSQL connection pooler and proxy written in Rust featuring transaction pooling, read/write query splitting, sharding, and automatic replica failover.
 
-- **[Odyssey (Yandex)](https://github.com/yandex/odyssey)** [![GitHub stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
+- **[Odyssey (Yandex)](https://github.com/yandex/odyssey)** [![GitHub_Stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
   Advanced, multi-threaded PostgreSQL connection pooler and request router engineered in C for high-throughput production workloads with per-user/database routing and TLS support.
 
-- **[mcrouter (Meta)](https://github.com/facebook/mcrouter)** [![GitHub stars](https://img.shields.io/github/stars/facebook/mcrouter?style=social&color=white)](https://github.com/facebook/mcrouter/stargazers)  
+- **[mcrouter (Meta)](https://github.com/facebook/mcrouter)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/mcrouter?style=social&color=white)](https://github.com/facebook/mcrouter/stargazers)  
   Battle-tested open-source Memcached protocol router developed by Meta for pooling connections, sharding keys, and replicating traffic across distributed cache tiers.
 
-- **[Supavisor (`supabase/supavisor`)](https://github.com/supabase/supavisor)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supavisor?style=social&color=white)](https://github.com/supabase/supavisor/stargazers)  
+- **[Supavisor (`supabase/supavisor`)](https://github.com/supabase/supavisor)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supavisor?style=social&color=white)](https://github.com/supabase/supavisor/stargazers)  
   Modern, cloud-native, multi-tenant PostgreSQL connection pooler written in Elixir capable of multiplexing millions of concurrent client connections across distributed cluster nodes.
 
-- **[Predixy](https://github.com/joyieldInc/predixy)** [![GitHub stars](https://img.shields.io/github/stars/joyieldInc/predixy?style=social&color=white)](https://github.com/joyieldInc/predixy/stargazers)  
+- **[Predixy](https://github.com/joyieldInc/predixy)** [![GitHub_Stars](https://img.shields.io/github/stars/joyieldInc/predixy?style=social&color=white)](https://github.com/joyieldInc/predixy/stargazers)  
   High-performance, multi-threaded open-source proxy for Redis Sentinel and Redis Cluster offering connection pooling, read/write splitting, and pipelining.
 
-- **[MariaDB MaxScale](https://github.com/mariadb-corporation/MaxScale)** [![GitHub stars](https://img.shields.io/github/stars/mariadb-corporation/MaxScale?style=social&color=white)](https://github.com/mariadb-corporation/MaxScale/stargazers)  
+- **[MariaDB MaxScale](https://github.com/mariadb-corporation/MaxScale)** [![GitHub_Stars](https://img.shields.io/github/stars/mariadb-corporation/MaxScale?style=social&color=white)](https://github.com/mariadb-corporation/MaxScale/stargazers)  
   Intelligent open-source database proxy for MariaDB and MySQL providing connection pooling, transparent read/write splitting, firewall filtering, and automatic primary switchover.
 
-- **[pgagroal](https://github.com/pgagroal/pgagroal)** [![GitHub stars](https://img.shields.io/github/stars/pgagroal/pgagroal?style=social&color=white)](https://github.com/pgagroal/pgagroal/stargazers)  
+- **[pgagroal](https://github.com/pgagroal/pgagroal)** [![GitHub_Stars](https://img.shields.io/github/stars/pgagroal/pgagroal?style=social&color=white)](https://github.com/pgagroal/pgagroal/stargazers)  
   High-performance, protocol-native PostgreSQL connection pooler written in C with zero-copy I/O, Prometheus metrics, and dynamic configuration reloads.
 
-- **[pgpool-II](https://github.com/pgpool/pgpool2)** [![GitHub stars](https://img.shields.io/github/stars/pgpool/pgpool2?style=social&color=white)](https://github.com/pgpool/pgpool2/stargazers)  
+- **[pgpool-II](https://github.com/pgpool/pgpool2)** [![GitHub_Stars](https://img.shields.io/github/stars/pgpool/pgpool2?style=social&color=white)](https://github.com/pgpool/pgpool2/stargazers)  
   Comprehensive open-source PostgreSQL middleware providing connection pooling, automatic load balancing across read replicas, automated failover, and in-memory query caching.
 
-- **[VIP-Manager](https://github.com/cybertec-postgresql/vip-manager)** [![GitHub stars](https://img.shields.io/github/stars/cybertec-postgresql/vip-manager?style=social&color=white)](https://github.com/cybertec-postgresql/vip-manager/stargazers)  
+- **[VIP-Manager](https://github.com/cybertec-postgresql/vip-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cybertec-postgresql/vip-manager?style=social&color=white)](https://github.com/cybertec-postgresql/vip-manager/stargazers)  
   Lightweight open-source utility managing Virtual IP addresses based on Patroni/etcd consensus state for seamless database proxy failover.
 
-- **[pgbouncer_exporter (`prometheus-community/pgbouncer_exporter`)](https://github.com/prometheus-community/pgbouncer_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus-community/pgbouncer_exporter?style=social&color=white)](https://github.com/prometheus-community/pgbouncer_exporter/stargazers)  
+- **[pgbouncer_exporter (`prometheus-community/pgbouncer_exporter`)](https://github.com/prometheus-community/pgbouncer_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus-community/pgbouncer_exporter?style=social&color=white)](https://github.com/prometheus-community/pgbouncer_exporter/stargazers)  
   Official Prometheus exporter for monitoring PgBouncer active/waiting client counts, server pool saturation, query wait times, and transaction throughput.
 
 ## ⭐ Star History
